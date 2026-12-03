@@ -1,3 +1,10 @@
+/*
+@author eric
+
+
+*/
+
+
 public class CalculadoraDivisas {
  public static final double TASA_DOLAR = 1.08;
  public static final double TASA_LIBRA = 0.85;
@@ -10,5 +17,8 @@ public class CalculadoraDivisas {
  }
  public static double eurosAYenes(double euros) {
  return euros * TASA_YEN;
+ }
+ public static double dolaresAEuros(double dolares) {
+ return dolares * 1/TASA_YEN;
  }
 }
